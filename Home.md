@@ -5,7 +5,7 @@ The main func calls 3 threads sending request to google, twitter, DuckDuckgo API
 The result array for each search contains its original url and the search result which is initialized to "Resource unavailable" if any thread wasn't able to finish in time, then this error message could be displayed.\
 \
 The DuckDuckGo search bug has bug. The query field will be only take 1 word as input. Space separated words in query for example:\
-http://api.duckduckgo.com/?q='lectures today'&format=json) won't work.
+http://api.duckduckgo.com/?q='lectures today'&format=json won't work.
 Tried even substituting the space with '%20' , '+' eg: lectures%20today; lectures+today; still didn't work.\
 \
 Finally the results are aggregated into JSON format using json.dumps().  
